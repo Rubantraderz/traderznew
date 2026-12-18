@@ -5,9 +5,9 @@
     <classes>
       <class name="customerPortal.Hybrid">
         <methods>
-          <include name="Testcase_006"/>
-          <include name="afterAll"/>
-          <include name="beforeAll"/>
+          <include name="openBrowser"/>
+          <include name="Testcase_015"/>
+          <include name="closeBrowser"/>
         </methods>
       </class> <!-- customerPortal.Hybrid -->
     </classes>
